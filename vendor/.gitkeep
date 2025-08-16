@@ -1,0 +1,4 @@
+# This directory will contain the source code for vendored dependencies
+# such as librdkafka, hiredis, and sqlite3.
+# Including these libraries' source code directly in the project makes
+# the build process self-contained and independent of system-installed libraries.

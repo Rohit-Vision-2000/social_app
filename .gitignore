@@ -1,0 +1,8 @@
+# Build artifacts
+build/
+*.log
+*.so
+*.exe
+
+# Cache files
+cache/
